@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GourmetReserve | Fine Dining</title>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Nav -->
+  <nav>
+    <div class="container nav-wrap">
+      <a href="#" class="logo">GOURMET<span class="text-gold">RESERVE</span></a>
+      <div class="nav-links">
+        <a href="#" class="active">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#reservations">Reservations</a>
+      </div>
+      <div class="mobile-toggle">
+        <i data-lucide="menu"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="parallax-bg"></div>
+    <div class="container hero-content">
+      <h1>Taste the <span class="text-gold">Extraordinary</span></h1>
+      <p>Experience world-class dining with an ambiance to match. Reserve your table today.</p>
+
+      <form class="booking-form">
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date" class="form-control">
+        </div>
+        <div class="form-group">
+          <label>Time</label>
+          <select class="form-control">
+            <option>07:00 PM</option>
+            <option>08:00 PM</option>
+            <option>09:00 PM</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Guests</label>
+          <select class="form-control">
+            <option>2 People</option>
+            <option>4 People</option>
+            <option>6 People</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-fill">Check Availability</button>
+      </form>
+    </div>
+  </header>
+
+  <!-- Featured -->
+  <section id="menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Culinary <span class="text-gold">Masterpieces</span></h2>
+        <div class="separator"></div>
+      </div>
+
+      <div class="grid">
+        <div class="card reveal">
+          <div class="card-img">
+            <img src="assets/dish1.png" alt="Dish">
+          </div>
+          <div class="card-content">
+            <div class="rating">
+              <i data-lucide="star" style="width:14px; display:inline;"></i> 5.0
+            </div>
+            <h3>Truffle Risotto</h3>
+            <div class="meta">
+              <span><i data-lucide="chef-hat" style="width:14px; display:inline;"></i> Chef Special</span>
+              <span>$45</span>
+            </div>
+            <p style="color:#8892b0; font-size:14px;">Imported Italian rice with fresh black truffles and parmesan
+              crisp.</p>
+          </div>
+        </div>
+
+        <div class="card reveal" style="transition-delay: 0.2s;">
+          <div class="card-img">
+            <img src="assets/dish2.png" alt="Dish">
+          </div>
+          <div class="card-content">
+            <div class="rating">
+              <i data-lucide="star" style="width:14px; display:inline;"></i> 4.9
+            </div>
+            <h3>Wagyu Steak</h3>
+            <div class="meta">
+              <span><i data-lucide="flame" style="width:14px; display:inline;"></i> Grill</span>
+              <span>$85</span>
+            </div>
+            <p style="color:#8892b0; font-size:14px;">A5 Japanese Wagyu grilled to perfection over charcoal.</p>
+          </div>
+        </div>
+
+        <div class="card reveal" style="transition-delay: 0.4s;">
+          <div class="card-img">
+            <img src="assets/restaurant3.png" alt="Dish">
+          </div>
+          <div class="card-content">
+            <div class="rating">
+              <i data-lucide="star" style="width:14px; display:inline;"></i> 4.8
+            </div>
+            <h3>Ocean's Catch</h3>
+            <div class="meta">
+              <span><i data-lucide="fish" style="width:14px; display:inline;"></i> Seafood</span>
+              <span>$55</span>
+            </div>
+            <p style="color:#8892b0; font-size:14px;">Daily fresh catch served with seasonal vegetables and lemon
+              butter.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section style="background: #0d0e12;">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Simple <span class="text-gold">Process</span></h2>
+        <div class="separator"></div>
+      </div>
+
+      <div class="steps">
+        <div class="step-item reveal">
+          <div class="step-num">01</div>
+          <h3 style="margin-bottom:15px; color:#fff;">Discover</h3>
+          <p style="color:#8892b0; font-size:14px;">Browse our curated menu and find your perfect dish.</p>
+        </div>
+        <div class="step-item reveal" style="transition-delay: 0.2s;">
+          <div class="step-num">02</div>
+          <h3 style="margin-bottom:15px; color:#fff;">Reserve</h3>
+          <p style="color:#8892b0; font-size:14px;">Select your date, time and table preference in seconds.</p>
+        </div>
+        <div class="step-item reveal" style="transition-delay: 0.4s;">
+          <div class="step-num">03</div>
+          <h3 style="margin-bottom:15px; color:#fff;">Enjoy</h3>
+          <p style="color:#8892b0; font-size:14px;">Arrive and experience an unforgettable evening.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="about">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="#" class="logo">GOURMET<span class="text-gold">RESERVE</span></a>
+          <p>Elevating the dining experience through exceptional cuisine and atmosphere.</p>
+          <div class="social">
+            <i data-lucide="instagram"></i>
+            <i data-lucide="twitter"></i>
+            <i data-lucide="facebook"></i>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Private Dining</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="#">info@gourmetreserve.com</a></li>
+            <li><a href="#">+1 (555) 000-0000</a></li>
+            <li><a href="#">123 Culinary Ave, NY</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2026 GourmetReserve. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
